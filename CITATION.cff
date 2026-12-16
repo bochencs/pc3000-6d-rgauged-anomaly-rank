@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this note and its computational certificate."
+title: "A sharp bulk anomaly bound for ordinary R gauging in six dimensions"
+type: software
+authors:
+  - given-names: Bo
+    family-names: Chen
+    affiliation: Independent Researcher
+license: MIT
+date-released: 2026-12-16
+preferred-citation:
+  type: manuscript
+  title: "A sharp bulk anomaly bound for ordinary R gauging in six dimensions"
+  authors:
+    - given-names: Bo
+      family-names: Chen
+      affiliation: Independent Researcher
+  year: 2026
