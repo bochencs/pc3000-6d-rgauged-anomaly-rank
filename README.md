@@ -1,6 +1,6 @@
 # A sharp bulk anomaly bound for ordinary R gauging in six dimensions
 
-Bo Chen · Independent Researcher · 2026  
+Bo Chen · University of Hong Kong · 2026  
 PC-003000 · String Universality for consistent quantum gravity effective field theories · `pc3000-6d-rgauged-anomaly-rank` · `bochencs`
 
 For one tensor and ordinary gauged $U(1)_R$, the bulk anomaly equations imply a sharp Sugawara-form budget of **25**. Becker–You models I, III and IV saturate it. The semisimple rank is at most **45**, or **25** for integral heights; add one for the total rank. For $SU(2)^p\times SU(3)^q$, only twelve exponent triples remain as candidates. See [the theorem and proof](THEOREM_AND_PROOF.md) for the precise lattice hypotheses, finiteness argument and comparison with string probes.

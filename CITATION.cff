@@ -5,7 +5,7 @@ type: software
 authors:
   - given-names: Bo
     family-names: Chen
-    affiliation: Independent Researcher
+    affiliation: University of Hong Kong
 license: MIT
 date-released: 2026-12-16
 preferred-citation:
@@ -14,5 +14,5 @@ preferred-citation:
   authors:
     - given-names: Bo
       family-names: Chen
-      affiliation: Independent Researcher
+      affiliation: University of Hong Kong
   year: 2026

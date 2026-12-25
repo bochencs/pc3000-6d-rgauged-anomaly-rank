@@ -1,6 +1,6 @@
 # A sharp bulk anomaly bound for ordinary R gauging in six dimensions
 
-Bo Chen · Independent Researcher · 2026
+Bo Chen · University of Hong Kong · 2026
 
 ## 1. Theorem and comparison
 
